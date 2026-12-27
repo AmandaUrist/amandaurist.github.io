@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Amanda Urist's GIS, environmental geoscience, hydrogeology, and spatial analysis portfolio.">
+  <meta name="theme-color" content="#18343d">
+  <title>Amanda Urist | GIS & Environmental Mapping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home">AMANDA URIST<span>.</span></a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav"><a href="#projects">Projects</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">GIS · ENVIRONMENTAL GEOSCIENCE · HYDROGEOLOGY</p>
+    <h1>Mapping the world<br><em>around us.</em></h1>
+    <p class="hero-intro">Turning environmental data into maps and visualizations that make complex information easier to understand.</p>
+    <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↓</span></a><a class="button button-outline" href="#contact">Get in touch</a></div>
+    <div class="hero-tags"><span>SPATIAL ANALYSIS</span><span>DATA VISUALIZATION</span><span>ENVIRONMENTAL RESEARCH</span></div>
+  </div>
+  <div class="hero-art" aria-label="Abstract topographic map illustration">
+    <div class="map-label label-one">40° 42' N</div><div class="map-label label-two">ENVIRONMENT / PLACE / DATA</div>
+    <div class="contour contour-a"></div><div class="contour contour-b"></div><div class="contour contour-c"></div><div class="contour contour-d"></div>
+    <div class="map-pin"><span></span></div><div class="map-cross">+</div>
+  </div>
+</section>
+
+<section class="projects section" id="projects">
+  <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Maps with a purpose.</h2></div><p class="section-note">A selection of GIS, environmental mapping, and spatial analysis projects.</p></div>
+
+  <article class="project-card">
+    <div class="project-image"><img src="images/forever-wild-trails.webp" alt="New York City Forever Wild trails and subway accessibility map"></div>
+    <div class="project-copy"><p class="project-number">01 / URBAN ECOLOGY</p><h3>Forever Wild Trails & Subway Accessibility</h3>
+      <p class="project-purpose">New York City’s urban landscape includes protected natural areas that preserve ecologically valuable habitats. Many of these places are also reachable by public transportation, connecting residents and visitors with nature.</p>
+      <p class="project-role"><strong>My GIS work</strong><br>I used NYC trail datasets to identify Forever Wild trails within 0.5 miles of subway stations. I combined trail locations with transit data to create a map that helps users explore protected natural areas and nearby subway access.</p>
+      <a class="text-link project-link" href="#contact" data-link="trails">Add interactive map link <span>↗</span></a>
+    </div>
+  </article>
+
+  <article class="project-card project-reverse">
+    <div class="project-image"><img src="images/lead-service-lines.webp" alt="Map of lead, non-lead, and unknown water service line materials in New York City"></div>
+    <div class="project-copy"><p class="project-number">02 / PUBLIC HEALTH</p><h3>NYC Lead Water Service Lines</h3>
+      <p class="project-purpose">Lead service lines can contribute lead to drinking water through corrosion, potentially exposing people to a serious health hazard. Identifying service-line materials helps residents understand where potential concerns may exist.</p>
+      <p class="project-role"><strong>My GIS work</strong><br>I used NYC water service-line material data to map lead, non-lead, and unknown lines. I developed a spatial visualization highlighting the distribution and density of each material category, allowing users to explore potential areas of concern.</p>
+      <a class="text-link project-link" href="#contact" data-link="lead">Add interactive map link <span>↗</span></a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-image"><img src="images/community-water-systems.webp" alt="Map of community public water system locations across New York State"></div>
+    <div class="project-copy"><p class="project-number">03 / WATER RESOURCES</p><h3>New York Community Water Systems</h3>
+      <p class="project-purpose">New York residents receive drinking water from public water systems that serve different communities. Knowing which system supplies an area can help residents find the appropriate supplier and request information about their drinking water.</p>
+      <p class="project-role"><strong>My GIS work</strong><br>I combined datasets containing public water system locations, service-area information, and supplier contact records. I linked systems to the counties they serve and developed an interactive map where users can explore system locations and associated contact information.</p>
+      <a class="text-link project-link" href="#contact" data-link="water">Add interactive map link <span>↗</span></a>
+    </div>
+  </article>
+
+  <article class="project-card project-reverse">
+    <div class="project-image pfas-visual" role="img" aria-label="PFAS in New York drinking water StoryMap project cover">
+      <div class="pfas-topline">NEW YORK · DRINKING WATER</div><div class="pfas-title">PFAS<br><span>IN OUR WATER</span></div><div class="pfas-bottom"><span>UCMR 5</span><span>MONITORING · MAPPING · STANDARDS</span></div><div class="pfas-dots"></div>
+    </div>
+    <div class="project-copy"><p class="project-number">04 / ENVIRONMENTAL CONTAMINATION</p><h3>PFAS in New York Drinking Water</h3>
+      <p class="project-purpose">PFAS are a group of persistent chemicals often called “forever chemicals” because they break down very slowly in the environment. This StoryMap explores drinking-water monitoring in New York through the EPA’s Fifth Unregulated Contaminant Monitoring Rule (UCMR 5).</p>
+      <p class="project-role"><strong>My GIS work</strong><br>I created maps showing sampled public water systems and the measured concentrations of two PFAS compounds, PFOA and PFOS. I visualized their geographic distribution, highlighted the highest reported concentrations, and compared results with federal drinking-water standards.</p>
+      <a class="text-link project-link" href="#contact" data-link="pfas">Add StoryMap link <span>↗</span></a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-image"><img src="images/saltwater-intrusion.webp" alt="Groundwater well location map and chloride concentration cross section in South Brooklyn"></div>
+    <div class="project-copy"><p class="project-number">05 / HYDROGEOLOGY</p><h3>Saltwater Intrusion in South Brooklyn</h3>
+      <p class="project-purpose">Saltwater intrusion occurs when seawater migrates into freshwater groundwater systems. In coastal areas, increasing salinity can threaten freshwater resources and make groundwater unsuitable for certain uses.</p>
+      <p class="project-role"><strong>My GIS and geological work</strong><br>I developed a groundwater well-location map and a geological cross section illustrating chloride concentrations in South Brooklyn groundwater samples. The cross section shows how salinity changes with distance from the shoreline and depth, helping communicate the horizontal and vertical extent of saltwater intrusion.</p>
+      <a class="text-link project-link" href="#contact" data-link="salt">Add larger figure or project link <span>↗</span></a>
+    </div>
+  </article>
+</section>
+
+<section class="about section" id="about">
+  <div class="about-mark"><span>GIS</span><span>GEO</span><span>DATA</span></div>
+  <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Science, place, and perspective.</h2>
+    <p>I am a geoscientist with a background in environmental geochemistry and hydrogeology and six years of experience using GIS platforms for geographic analysis, environmental mapping, and subsurface visualization.</p>
+    <p>My work combines scientific research, spatial analysis, and data visualization. Through academic research and field and laboratory experience, I have developed skills in collecting, processing, interpreting, and communicating complex datasets.</p>
+    <p>I am particularly interested in using GIS to explore environmental and public health topics, including drinking water resources, contamination, groundwater systems, and the relationship between people and their surrounding environments.</p>
+    <p>I believe scientific data is most valuable when it can be understood and used by others. I enjoy transforming complex information into maps and visualizations that communicate environmental conditions, highlight spatial patterns, and connect data to the communities and landscapes it represents.</p>
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="contact-intro"><p class="eyebrow">GET IN TOUCH</p><h2>Have a project in mind?<br><em>Let's connect.</em></h2>
+    <p>Whether you're interested in environmental mapping, GIS analysis, data visualization, or developing a map for a particular project, I'd love to hear from you.</p>
+    <a class="email-link" href="mailto:amandaurist@gmail.com">amandaurist@gmail.com ↗</a>
+    <a class="email-link" id="linkedin-link" href="#" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+  </div>
+  <form class="contact-form" action="https://formsubmit.co/amandaurist@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New message from your GIS portfolio">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_template" value="table">
+    <label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" required>
+    <label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+    <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project or question..." required></textarea>
+    <button class="button button-primary" type="submit">Send message <span>↗</span></button>
+    <p class="form-note">The first time you use the form, FormSubmit may ask you to confirm your email address.</p>
+  </form>
+</section>
+</main>
+<footer><a class="brand" href="#home">AMANDA URIST<span>.</span></a><p>GIS · Environmental Geoscience · Hydrogeology</p><a href="mailto:amandaurist@gmail.com">Email me ↗</a><small>© <span id="year"></span> Amanda Urist</small></footer>
+<script src="script.js"></script>
+</body></html>
