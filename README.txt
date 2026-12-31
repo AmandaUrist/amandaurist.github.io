@@ -1,17 +1,16 @@
-AMANDA URIST PORTFOLIO UPDATE
+AMANDA URIST PORTFOLIO UPDATE — VERSION 4
 
-Files:
+Website files:
 - index.html
 - style.css
 - script.js
-- images/layered-city-mapping.webp (new hero illustration)
-- images/lead-service-lines-overview.webp
-- images/saltwater-intrusion.webp
 
-Before publishing:
-1. Upload the entire images folder, preserving its name and all three image files.
-2. The South Brooklyn image is included as images/saltwater-intrusion.webp.
-3. The lead-line map is hosted separately on Cloudflare R2; do not change its Cloudflare files.
-4. The PFAS StoryMap iframe requires the story to be published and shared with Everyone in ArcGIS StoryMaps. If it still refuses to connect, use the story's own "Embed this story" option and replace the iframe with the exact code ArcGIS provides.
-5. The LinkedIn link has been added.
-6. The contact form uses FormSubmit and may require email confirmation on first use.
+The three images (hero illustration, NYC lead service-line overview, and South Brooklyn saltwater-intrusion figure) are embedded directly inside index.html. They will display even if the images folder is not uploaded separately.
+
+GitHub Pages:
+1. Replace the previous website files with the files in this ZIP.
+2. Upload index.html, style.css, and script.js to the repository root (same level as before).
+3. Commit the changes and hard-refresh the live site with Ctrl+Shift+R.
+
+Cloudflare map:
+The lead-line map viewer is widened in the website. To remove the internal horizontal/vertical scrollbars and let the map fill the wider frame, replace the existing QGIS2Web index.html in Cloudflare R2 with the separately supplied responsive_map_index.html. Keep all other QGIS2Web files and folders unchanged.

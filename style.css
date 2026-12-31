@@ -2,7 +2,7 @@
 :root{--ink:#26332e;--muted:#68756d;--green:#527b68;--green-dark:#365c4a;--line:#dce4dc;--paper:#f7f8f5;--white:#fff}
 html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}
 .site-header{height:76px;padding:0 clamp(22px,6vw,96px);display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.brand{font:800 19px "Manrope",sans-serif;letter-spacing:.13em}.nav{display:flex;align-items:center;gap:34px;font-size:14px;font-weight:600}.nav a{color:#536159}.nav a:hover{color:var(--green-dark)}.nav-contact{padding:8px 16px;border:1px solid #b8c9bc;border-radius:3px}.menu-toggle{display:none}
+.brand{font:800 26px "Manrope",sans-serif;letter-spacing:.13em}.nav{display:flex;align-items:center;gap:34px;font-size:14px;font-weight:600}.nav a{color:#536159}.nav a:hover{color:var(--green-dark)}.nav-contact{padding:8px 16px;border:1px solid #b8c9bc;border-radius:3px}.menu-toggle{display:none}
 .hero{min-height:540px;padding:90px clamp(22px,9vw,145px);display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center;background:linear-gradient(120deg,#fbfcfa,#edf3ed);border-bottom:1px solid var(--line)}
 .hero-copy{max-width:780px}.eyebrow{margin:0 0 17px;color:var(--green);font-size:14px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
 h1,h2,h3{font-family:"Manrope",sans-serif;line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(40px,5.2vw,72px);margin:0 0 24px;font-weight:700}h1 em,h2 em{color:var(--green);font-style:normal}.hero-intro{font-size:18px;color:#5b6860;max-width:590px;margin:0 0 30px}
@@ -45,4 +45,28 @@ footer{padding:25px clamp(22px,6vw,96px);display:flex;align-items:center;justify
   .project-card.story-project .story-map{
     height:560px;
   }
+}
+
+
+/* Wider interactive project viewers on desktop. */
+.project-card.lead-project{
+  grid-template-columns:minmax(250px,0.62fr) minmax(0,1.38fr);
+  gap:clamp(24px,3.2vw,44px);
+  align-items:start;
+}
+.project-card.lead-project .project-visual-stack{min-width:0;width:100%;}
+.project-card.lead-project .lead-map{height:820px;}
+.project-card.story-project{
+  /* The StoryMap appears first in the reversed project layout. */
+  grid-template-columns:minmax(0,1.65fr) minmax(280px,0.75fr);
+  gap:clamp(24px,3.2vw,44px);
+}
+.project-card.story-project .story-embed-wrap{width:100%;min-width:0;}
+.project-card.story-project .story-map{width:100%;height:720px;}
+@media(max-width:800px){
+  .brand{font-size:22px;}
+  .project-card.lead-project{grid-template-columns:1fr;}
+  .project-card.lead-project .lead-map{height:680px;}
+  .project-card.story-project{grid-template-columns:1fr;}
+  .project-card.story-project .story-map{height:560px;}
 }
