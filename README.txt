@@ -1,16 +1,16 @@
-AMANDA URIST GIS PORTFOLIO
+AMANDA URIST PORTFOLIO UPDATE
 
-FILES
-- index.html: portfolio page content
-- style.css: website design and responsive layout
-- script.js: navigation and project/LinkedIn links
-- images/: your uploaded map preview images
+Files:
+- index.html
+- style.css
+- script.js
+- images/lead-service-lines-overview.webp
 
-PUBLISH
-Upload the contents of this folder (index.html, style.css, script.js, images folder) into the ROOT of your GitHub repository named amandaurist.github.io.
+Before publishing:
+1. Add your existing trail map image if you want a static preview; the project currently uses the Google My Maps interactive embed.
+2. Add your South Brooklyn image and update the fifth project placeholder. The original static image was not included in this upload.
+3. Add your LinkedIn URL in script.js (replace the href="#" in index.html).
+4. Review project 4's exact PFOS/PFOA map ordering and captions; the project text lists PFOS first.
+5. The contact form uses FormSubmit and may require email confirmation on first use.
 
-CUSTOMIZE LINKS
-Open script.js and replace the blank values in projectUrls with your published project URLs. Add your LinkedIn profile URL to the linkedin variable.
-
-CONTACT FORM
-The contact form uses FormSubmit and is configured for amandaurist@gmail.com. On first submission, FormSubmit may send an activation email to confirm the address. This is a third-party form service, not a GitHub feature.
+The first three projects and PFAS StoryMap are embedded directly in the page. The lead-line map uses the verified Cloudflare R2 URL.
