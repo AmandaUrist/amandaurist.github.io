@@ -4,13 +4,14 @@ Files:
 - index.html
 - style.css
 - script.js
+- images/layered-city-mapping.webp (new hero illustration)
 - images/lead-service-lines-overview.webp
+- images/saltwater-intrusion.webp
 
 Before publishing:
-1. Add your existing trail map image if you want a static preview; the project currently uses the Google My Maps interactive embed.
-2. Add your South Brooklyn image and update the fifth project placeholder. The original static image was not included in this upload.
-3. Add your LinkedIn URL in script.js (replace the href="#" in index.html).
-4. Review project 4's exact PFOS/PFOA map ordering and captions; the project text lists PFOS first.
-5. The contact form uses FormSubmit and may require email confirmation on first use.
-
-The first three projects and PFAS StoryMap are embedded directly in the page. The lead-line map uses the verified Cloudflare R2 URL.
+1. Upload the entire images folder, preserving its name and all three image files.
+2. The South Brooklyn image is included as images/saltwater-intrusion.webp.
+3. The lead-line map is hosted separately on Cloudflare R2; do not change its Cloudflare files.
+4. The PFAS StoryMap iframe requires the story to be published and shared with Everyone in ArcGIS StoryMaps. If it still refuses to connect, use the story's own "Embed this story" option and replace the iframe with the exact code ArcGIS provides.
+5. The LinkedIn link has been added.
+6. The contact form uses FormSubmit and may require email confirmation on first use.
